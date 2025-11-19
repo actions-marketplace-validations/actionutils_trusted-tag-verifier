@@ -78,6 +78,6 @@ jobs:
       pull-requests: write # Required for bumpr commenting
       actions: read      # Required for SLSA generator
       attestations: write # Required for build provenance attestation
-    uses: actionutils/trusted-tag-releaser/.github/workflows/trusted-release-workflow.yml@v0
+    uses: actionutils/trusted-tag-releaser/.github/workflows/trusted-release-workflow.yml@v2
     secrets:
       github-token: ${{ secrets.GITHUB_TOKEN }}
